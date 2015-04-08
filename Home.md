@@ -18,4 +18,4 @@ cominciamo a committare il progetto:
 i "bachi" di cui abbiamo parlato li inserisco qui perchè dovrebbero diventare test cases:
 - utente non loggato: se clicca su "upvote" deve essere rediretto su login/registrazione
 - nella pagina DisplayQuestion il menu non funziona
-- [anche da loggato, i tastini di voto non funzionano, è strano perchè funzionava tutto fino a poco fa]
+- [anche da loggato, i tastini di voto non funzionano, mi da un errore con il db, non riesce a comunicare...]
