@@ -8,10 +8,13 @@
 5. `git push`
 6. test per beta users
 
-## Rilascio in Produzione:
+## Aggiornare il branch heroku_deploy alle ultime modifiche sul master
 7. `git checkout heroku_deploy`
 8. `git pull origin master`
 9. `git push`
+
+## Rilascio in Produzione:
+Dopo aver aggiornato il branch è possibile deployare su heroku col comando:
 10. `git push heroku heroku_deploy:master`
 
 # Processo bug fix per collaboratori:
