@@ -15,6 +15,7 @@
 
 ## Rilascio in Produzione:
 Dopo aver aggiornato il branch è possibile deployare su heroku col comando:
+
 10. `git push heroku heroku_deploy:master`
 
 # Processo bug fix per collaboratori:
